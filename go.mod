@@ -3,7 +3,7 @@ module ahv-console
 go 1.26.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.17
 	golang.org/x/term v0.47.0
 )
 
